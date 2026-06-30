@@ -1,0 +1,34 @@
+# Functional targets
+- Download scenery from
+  - ArcGIS (Worldwide) :white_check_mark:
+  - PNOA (Spain)
+  - USGS (USA)
+  - GeoportalPL (Poland)
+  - Geoservice Bayern (Bavaria, Germany)
+- Divide tile for download and join parts
+- Error handling
+  - Download lower resolution :white_check_mark:
+  - Crop from wider area
+  - Copy neighboring image
+  - Save download info along with the image
+  - Touch files when used
+- Compress images (DDS)
+- Area download (radius from location)
+- Follow aircraft
+- Threading
+- Disk space management (clean by date or disk usage)
+
+# Interface
+- Working GUI
+  - Select image service
+  - Set resolution
+  - Set location (ICAO or coordinates)
+  - Set download radius
+  - Set aircraft following
+  - Set threads number
+  - Manage disk space
+    - Usage limit
+    - Date limit
+    - Auto clean
+    - Manual clean (with optional ad hoc limits)
+- Interactive map
