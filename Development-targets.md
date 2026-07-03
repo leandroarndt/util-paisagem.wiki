@@ -1,5 +1,5 @@
 # Functional targets
-- Download scenery from
+- Download scenery from:
   - ArcGIS (Worldwide) :white_check_mark:
   - PNOA (Spain)
   - USGS (USA)
@@ -11,12 +11,12 @@
   - Crop from wider area
   - Copy neighboring image
   - Save download info along with the image
-  - Touch files when used
 - Compress images (DDS)
-- Area download (radius from location)
+- Area download (radius from location) :white_check_mark:
 - Follow aircraft
 - Threading
 - Disk space management (clean by date or disk usage)
+  - Touch files when used
 
 # Interface
 - Working GUI
