@@ -10,14 +10,14 @@
   - Download lower resolution :white_check_mark:
   - Crop from wider area
   - Copy neighboring image
-  - Save download info along with the image
+  - Save download info along with the image :white_check_mark:
 - Compress images as DDS based on user preferences or smaller file :white_check_mark:
 - Area download (radius from location) :white_check_mark:
   - Change resolution according to the distance from the central location :white_check_mark:
 - Follow aircraft
 - Threading
 - Disk space management (clean by date or disk usage)
-  - Touch files when used
+  - Touch files when used :white_check_mark:
 
 # Interface
 - Working GUI
