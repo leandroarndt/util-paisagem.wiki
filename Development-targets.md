@@ -11,7 +11,7 @@
   - Crop from wider area
   - Copy neighboring image
   - Save download info along with the image
-- Compress images (DDS)
+- Compress images as DDS base on user preferences or smaller file :white_check_mark:
 - Area download (radius from location) :white_check_mark:
 - Follow aircraft
 - Threading
