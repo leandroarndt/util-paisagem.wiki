@@ -13,6 +13,7 @@
   - Save download info along with the image
 - Compress images as DDS based on user preferences or smaller file :white_check_mark:
 - Area download (radius from location) :white_check_mark:
+  - Change resolution according to the distance from the central location :white_check_mark:
 - Follow aircraft
 - Threading
 - Disk space management (clean by date or disk usage)
