@@ -5,7 +5,7 @@
   - USGS (USA)
   - GeoportalPL (Poland)
   - Geoservice Bayern (Bavaria, Germany)
-- Divide tile for download and join parts
+- Divide tile for download and join its parts :white_check_mark:
 - Error handling
   - Download lower resolution :white_check_mark:
   - Crop from wider area
