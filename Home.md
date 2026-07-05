@@ -12,7 +12,7 @@ And "you", in a flight simulator, is a photo scenery. This project is dedicated 
 Julia Photoscenary often gets errors while retrieving images and simply can't deal with them well enough, leaving a black square at the ground. There is also a Python tool which can statically create photographic scenery for FlightGear, but not automated enough. _Útil paisagem_ is supposed to deal with it in a nicer, user-friendly way.
 
 ## Design goals
-_Útil paisagem_ should:
+_Útil paisagem_ goals are:
 * Download scenery and put it as a DDS image into a user-definable folder.
 * Deal with download errors in either of these ways:
   1. Trying to download at a smaller resolution.
@@ -20,3 +20,5 @@ _Útil paisagem_ should:
   3. Using a neighboring image, which is not good, but is better than having a black square.
 * Automatically remove old, unused scenery, or at user request.
 * Have a useful GUI.
+
+A more complete list is available [here](Development-targets).
