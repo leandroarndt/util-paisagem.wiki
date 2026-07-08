@@ -14,13 +14,13 @@
 - Compress images as DDS based on user preferences or smaller file :white_check_mark:
 - Area download (radius from location) :white_check_mark:
   - Change resolution according to the distance from the central location :white_check_mark:
-- Follow aircraft
-- Threading
+- Follow aircraft :white_check_mark:
+- Threading (partially done)
 - Disk space management (clean by date or disk usage)
   - Touch files when used :white_check_mark:
 
 # Interface
-- Working GUI
+- Working GUI (work in progress)
   - Select image service
   - Set resolution
   - Set location (ICAO or coordinates)
