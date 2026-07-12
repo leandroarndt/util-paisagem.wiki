@@ -23,7 +23,7 @@
 - Working GUI (work in progress)
   - Select image service
   - Set resolution
-  - Set location (ICAO or coordinates:white_check_mark:)
+  - Set location (ICAO or coordinates :white_check_mark:)
   - Set download radius
   - Set aircraft following
   - Set threads number
