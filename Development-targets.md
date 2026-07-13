@@ -23,7 +23,7 @@
 - Working GUI (work in progress)
   - Select image service
   - Set resolution
-  - Set location (ICAO or coordinates :white_check_mark:)
+  - Set location (ICAO or coordinates) :white_check_mark:
   - Set download radius
   - Set aircraft following
   - Set threads number
@@ -32,4 +32,10 @@
     - Date limit
     - Auto clean
     - Manual clean (with optional ad hoc limits)
-- Interactive map
+- Interactive map (work in progress):
+  - Search address or ICAO :white_check_mark:
+  - Point and click coordinate selection
+  - Download tile or area from map selection :white_check_mark:
+  - Add waypoint from map selection :white_check_mark:
+  - Manage waypoints (change order, delete) :white_check_mark:
+  - Rename waypoints
