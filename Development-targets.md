@@ -15,7 +15,7 @@
 - Area download (radius from location) :white_check_mark:
   - Change resolution according to the distance from the central location :white_check_mark:
 - Follow aircraft :white_check_mark:
-- Download tiles based on planned route
+- Download tiles based on planned route :white_check_mark:
 - Threading (partially done)
 - Disk space management (clean by date or disk usage)
   - Touch files when used :white_check_mark:
@@ -28,7 +28,7 @@
   - Set resolution
   - Set location (ICAO, coordinates or tile index) :white_check_mark:
   - Set download radius
-  - Set aircraft following
+  - Set aircraft following :white_check_mark:
   - Set threads number
   - Manage disk space
     - Usage limit
