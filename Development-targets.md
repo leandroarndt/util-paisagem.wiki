@@ -29,7 +29,7 @@
   - Set location (ICAO, coordinates or tile index) :white_check_mark:
   - Set download radius :white_check_mark:
   - Set aircraft following :white_check_mark:
-  - Set threads number
+  - Set threads number :white_check_mark:
   - Manage disk space
     - Usage limit
     - Date limit
