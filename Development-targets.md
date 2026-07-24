@@ -27,7 +27,7 @@
   - Select image service
   - Set resolution :white_check_mark:
   - Set location (ICAO, coordinates or tile index) :white_check_mark:
-  - Set download radius
+  - Set download radius :white_check_mark:
   - Set aircraft following :white_check_mark:
   - Set threads number
   - Manage disk space
