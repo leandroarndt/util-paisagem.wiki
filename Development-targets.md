@@ -25,7 +25,7 @@
   - Download single tile :white_check_mark:
   - Download area :white_check_mark:
   - Select image service
-  - Set resolution
+  - Set resolution :white_check_mark:
   - Set location (ICAO, coordinates or tile index) :white_check_mark:
   - Set download radius
   - Set aircraft following :white_check_mark:
