@@ -8,16 +8,22 @@ _It's Nothing._
 
 And "you", in a flight simulator, is a photo scenery. This project is dedicated to put the player inside a FlightGear airplane with an as useful landscape as possible.
 
-# Why a new photoscenery tool?
-Julia Photoscenary often gets errors while retrieving images and simply can't deal with them well enough, leaving a black square at the ground. There is also a Python tool which can statically create photographic scenery for FlightGear, but not automated enough. _Útil paisagem_ is supposed to deal with it in a nicer, user-friendly way. And a graphical user interface, of course.
+## Why a new photoscenery tool?
+Julia Photoscenary often gets errors while retrieving images and simply can't deal with them well enough, leaving a black square at the ground. There is also a Python tool which can statically create photographic scenery for FlightGear, but not automated enough. _Útil paisagem_ is supposed to deal with it in a nicer, user-friendly way. And with a graphical user interface, of course.
+
+## Installing _Útil paisagem_
+
+1. In order to install _Útil paisagem_, first ensure you have [Python 3.13 or higher](https://www.python.org/downloads/) installed.
+2. After this, download the [latest release](https://github.com/leandroarndt/util-paisagem/releases/latest) and decompress it on the folder of your choice.
+3. Run `install.sh` or `win_install.bat` depending on your operating system.
+4. It will then appear on your start menu or desktop. Use those shortcuts to run it.
+
+Read more [here](https://github.com/leandroarndt/util-paisagem/wiki/Installation).
 
 ## Design goals
 _Útil paisagem_ goals are:
 * Download scenery and put it as a DDS image into a user-definable folder.
-* Deal with download errors in either of these ways:
-  1. Trying to download at a smaller resolution.
-  2. Trying to download a wider area and cropping the image.
-  3. Using a neighboring image, which is not good, but is better than having a black square.
+* Deal with download errors.
 * Automatically remove old, unused scenery, or at user request.
 * Have a useful GUI.
 
