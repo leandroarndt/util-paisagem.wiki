@@ -3,6 +3,8 @@
 3. Run `install.sh` or `win_install.bat` depending on your operating system.
 4. It will then appear on your start menu or desktop. Use those shortcuts to run it.
 
+See [Usage](https://github.com/leandroarndt/util-paisagem/wiki/Usage) for post-installation instructions.
+
 ## Frequently imagined questions
 
 ### 1. What if I have multiple Python versions on my computer?
