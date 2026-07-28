@@ -3,6 +3,8 @@
 3. Run `install.sh` or `win_install.bat` depending on your operating system.
 4. It will then appear on your start menu or desktop. Use those shortcuts to run it.
 connection settings).
+5. Click "Settings" and configure them approprietly (specially the orthophotos folder and
+connection settings).
 6. Run FlightGear adding the folder **above** the orthophotos folder as an additional scenery
 folder.
 
