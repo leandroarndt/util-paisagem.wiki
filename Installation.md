@@ -2,6 +2,9 @@
 2. After this, download the [latest release](https://github.com/leandroarndt/util-paisagem/releases/latest) and decompress it on the folder of your choice.
 3. Run `install.sh` or `win_install.bat` depending on your operating system.
 4. It will then appear on your start menu or desktop. Use those shortcuts to run it.
+connection settings).
+6. Run FlightGear adding the folder **above** the orthophotos folder as an additional scenery
+folder.
 
 See [Usage](https://github.com/leandroarndt/util-paisagem/wiki/Usage) for post-installation instructions.
 
