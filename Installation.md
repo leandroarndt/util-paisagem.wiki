@@ -7,7 +7,9 @@ connection settings).
 6. Run FlightGear adding the folder **above** the orthophotos folder as an additional scenery
 folder.
 
-**Attention:** if the install script cannot find your Python executable, pass it as an argument to the script. E.g.:
+**Attention:** if the install script cannot find your Python executable, pass it as an
+argument to the script. E.g.: `./install.sh -p /path/to/python3` (Linux) or
+`win_install.bat -p c:\path\to\python.exe` (Windows).
 
 See [Usage](https://github.com/leandroarndt/util-paisagem/wiki/Usage) for post-installation instructions.
 
@@ -34,6 +36,8 @@ py -m venv .env
 python.exe -m pip install -r requirements.txt
 python.exe shortcut.py
 ```
+
+If you still cannot install it, please create an [issue](https://github.com/leandroarndt/util-paisagem/issues/new/choose) providing the output of the above attempts.
 
 ### 2. What if I have multiple Python versions on my computer?
 
