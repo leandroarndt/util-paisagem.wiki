@@ -32,6 +32,10 @@ connection settings).
 6. Run FlightGear adding the folder **above** the orthophotos folder as an additional scenery
 folder.
 
+**Attention:** if the install script cannot find your Python executable, pass it as an argument to the script. E.g.:
+
+```win_install.bat -p c:\path\to\python.exe```
+
 Read more [here](https://github.com/leandroarndt/util-paisagem/wiki/Installation).
 
 ![SBCT photoscenery](images/Screenshots/SBCT.png)
