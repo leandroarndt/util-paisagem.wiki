@@ -8,8 +8,18 @@ _It's Nothing._
 
 And "you", in a flight simulator, is a photo scenery. This project is dedicated to put the player inside a FlightGear airplane with an as useful landscape as possible.
 
+![Parque Estadual de Vila Velha](images/Screenshots/Parque%20Estadual%20de%20Vila%20Velha%20-%20SBPG.png)
+Parque Estadual de Vila Velha (Ponta Grossa, Brazil) photoscenery in FlightGear with Útil paisagem
+
 ## Why a new photoscenery tool?
-Julia Photoscenary often gets errors while retrieving images and simply can't deal with them well enough, leaving a black square at the ground. There is also a Python tool which can statically create photographic scenery for FlightGear, but not automated enough. _Útil paisagem_ is supposed to deal with it in a nicer, user-friendly way. And with a graphical user interface, of course.
+Julia Photoscenary often gets errors while retrieving images and simply can't deal with them
+well enough, leaving a black square at the ground. There is also a Python tool which can
+statically create photographic scenery for FlightGear, but not automated enough.
+_Útil paisagem_ is supposed to deal with photoscenery and solve download problems in a nice,
+user-friendly way. And with a graphical user interface, of course.
+
+![Route in Útil paisagem](images/util-paisagem-route.png)
+Route downloading in Útil paisagem
 
 ## Installing _Útil paisagem_
 
@@ -23,6 +33,9 @@ connection settings).
 folder.
 
 Read more [here](https://github.com/leandroarndt/util-paisagem/wiki/Installation).
+
+![SBCT photoscenery](images/Screenshots/SBCT.png)
+SBCT photoscenery in FlightGear with Útil paisagem
 
 ## Design goals
 _Útil paisagem_ goals are:
