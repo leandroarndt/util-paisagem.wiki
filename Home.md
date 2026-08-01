@@ -26,6 +26,7 @@ Route downloading in Útil paisagem
 There are currently two ways of installing _Útil paisagem_, depending on the computer's
 operating system. Both will create a shortcut to launch it, but the app may still be
 launched from the command line if the user wants.
+Read more [here](https://github.com/leandroarndt/util-paisagem/wiki/Installation).
 
 ### Linux (and possibly MacOS)
 
@@ -54,7 +55,7 @@ connection settings).
 4. Run FlightGear adding the folder **above** the `Orthophotos` folder as an additional scenery
 folder.
 
-Read more [here](https://github.com/leandroarndt/util-paisagem/wiki/Installation).
+Read more [here](https://github.com/leandroarndt/util-paisagem/wiki/Usage).
 
 ![SBCT photoscenery](images/Screenshots/SBCT.png)
 SBCT photoscenery in FlightGear with Útil paisagem
