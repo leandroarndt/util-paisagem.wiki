@@ -6,7 +6,7 @@
   - GeoportalPL (Poland)
   - Geoservice Bayern (Bavaria, Germany)
 - Divide tile for download and join its parts :white_check_mark:
-- Error handling
+- Error handling (partially done):
   - Download lower resolution :white_check_mark:
   - Crop from wider area
   - Copy neighboring image
@@ -21,7 +21,7 @@
   - Touch files when used :white_check_mark:
 
 # Interface
-- Working GUI (work in progress)
+- Working GUI: :white_check_mark:
   - Download single tile :white_check_mark:
   - Download area :white_check_mark:
   - Select image service
@@ -35,10 +35,10 @@
     - Date limit
     - Auto clean
     - Manual clean (with optional ad hoc limits)
-- Interactive map (work in progress):
+- Interactive map: :white_check_mark:
   - Search address or ICAO :white_check_mark:
-  - Point and click coordinate selection
+  - Point and click coordinate selection :white_check_mark:
   - Download tile or area from map selection :white_check_mark:
   - Add waypoint from map selection :white_check_mark:
   - Manage waypoints (change order, delete) :white_check_mark:
-  - Rename waypoints
+  - Rename waypoints :white_check_mark:
