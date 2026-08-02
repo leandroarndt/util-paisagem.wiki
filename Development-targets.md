@@ -16,7 +16,7 @@
   - Change resolution according to the distance from the central location :white_check_mark:
 - Follow aircraft :white_check_mark:
 - Download tiles based on planned route :white_check_mark:
-- Threading (partially done)
+- Threading :white_check_mark:
 - Disk space management (clean by date or disk usage)
   - Touch files when used :white_check_mark:
 
