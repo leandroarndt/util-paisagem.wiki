@@ -33,7 +33,7 @@
     - Usage limit :white_check_mark:
     - Date limit :white_check_mark:
     - Auto clean :white_check_mark:
-    - Manual clean
+    - Manual clean :white_check_mark:
 - Interactive map: :white_check_mark:
   - Search address or ICAO :white_check_mark:
   - Point and click coordinate selection :white_check_mark:
