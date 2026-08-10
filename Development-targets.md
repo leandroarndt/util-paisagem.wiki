@@ -17,8 +17,7 @@
 - Follow aircraft :white_check_mark:
 - Download tiles based on planned route :white_check_mark:
 - Threading :white_check_mark:
-- Disk space management (clean by date or disk usage)
-  - Touch files when used :white_check_mark:
+- Disk space management (clean by date or disk usage) :white_check_mark:
 
 # Interface
 - Working GUI: :white_check_mark:
@@ -30,11 +29,11 @@
   - Set download radius :white_check_mark:
   - Set aircraft following :white_check_mark:
   - Set threads number :white_check_mark:
-  - Manage disk space
-    - Usage limit
-    - Date limit
-    - Auto clean
-    - Manual clean (with optional ad hoc limits)
+  - Manage disk space (version 0.5) :white_check_mark:
+    - Usage limit :white_check_mark:
+    - Date limit :white_check_mark:
+    - Auto clean :white_check_mark:
+    - Manual clean
 - Interactive map: :white_check_mark:
   - Search address or ICAO :white_check_mark:
   - Point and click coordinate selection :white_check_mark:
