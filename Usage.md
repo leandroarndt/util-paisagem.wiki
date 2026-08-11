@@ -1,4 +1,4 @@
-In order to use _Útil paisagem_, click on "Settings" and adjust the path to scenery imagery to
+In order to use _Útil paisagem_, click on "[Settings](Settings)" and adjust the path to scenery imagery to
 an appropriate folder — it has to be called `Orthophotos` (see below). Adjust other settings
 according to your needs. The **parent** of the `Orthophotos` folder must be set at FlightGear
 launcher as an aditional scenery folder (in the case of the example below, it would be the
@@ -16,3 +16,5 @@ satellite imagery before entering the simulator. You may find a place using the 
 enter its coordinates. Aircraft following should be used as a helper when getting off-route.
 
 ![Útil paisagem with a route defined](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-route.png)
+
+**Please, take a look at the [settings](Settings) page on this wiki!**

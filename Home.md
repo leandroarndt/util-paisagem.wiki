@@ -55,7 +55,7 @@ connection settings).
 4. Run FlightGear adding the folder **above** the `Orthophotos` folder as an additional scenery
 folder.
 
-Read more on [usage](https://github.com/leandroarndt/util-paisagem/wiki/Usage).
+Read more on [usage](Usage) and [settings](Settings).
 
 ![SBCT photoscenery](images/Screenshots/SBCT.png)
 SBCT photoscenery in FlightGear with Útil paisagem
