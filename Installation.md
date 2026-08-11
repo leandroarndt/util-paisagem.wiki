@@ -22,7 +22,7 @@ and download the installer (`Util_Paisagem_Installer.exe`).
 2. Run the installer and follow the instructions.
 3. A shortcut will be created at the start menu. Use this shortcut to run it.
 
-See [Usage](https://github.com/leandroarndt/util-paisagem/wiki/Usage) for post-installation instructions.
+See [Usage](Usage) and [Settings](Settings) for post-installation instructions.
 
 ## Frequently imagined questions
 
