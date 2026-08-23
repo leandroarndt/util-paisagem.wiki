@@ -2,7 +2,7 @@
 - Download scenery from:
   - ArcGIS (Worldwide) :white_check_mark:
   - PNOA (Spain)
-  - USGS (USA)
+  - USGS (USA) :white_check_mark:
   - GeoportalPL (Poland)
   - Geoservice Bayern (Bavaria, Germany)
 - Divide tile for download and join its parts :white_check_mark:
@@ -19,11 +19,11 @@
 - Threading :white_check_mark:
 - Disk space management (clean by date or disk usage) :white_check_mark:
 
-# Interface
+# Interface :white_check_mark:
 - Working GUI: :white_check_mark:
   - Download single tile :white_check_mark:
   - Download area :white_check_mark:
-  - Select image service
+  - Select image service :white_check_mark:
   - Set resolution :white_check_mark:
   - Set location (ICAO, coordinates or tile index) :white_check_mark:
   - Set download radius :white_check_mark:
