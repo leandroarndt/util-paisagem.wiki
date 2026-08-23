@@ -4,15 +4,19 @@ When running _Útil paisagem_ for the first time, it's advisible to adjust its s
 
 ![Útil paisagem FlightGear settings tab](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-settings.png)
 
-This tab shows settings relative to the FlightGear installation and the directory in which the scenery images should be downloaded to. The folder above "Orthophotos" should be set at the FlightGear launch options.
+This tab shows settings relative to the FlightGear installation and the directory in which the scenery images should be downloaded to.
 
 The connection information tells _Útil paisagem_ how to reach FlightGear for aircraft following and live scenery download. This is also important so that _Útil paisagem_ knows when those tiles were last used, because this will let it know if it is already possible to clean those tiles to free disk space.
+
+The bottom part shows the FlightGear launch options regarding Útil paisagem.
 
 # Download tab
 
 ![Útil paisagem download settings tab](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-settings-download.png)
 
-The download tab tells the radius of region download from the center tile or the aircraft position.
+At the download tab, you can set which image service you want to use.
+
+It also allows setting the radius of region download from the center tile or the aircraft position.
 
 Download size tells how big each image will be when downloaded from the image provider. If the final tile image should be bigger than this setting, the tile will be downloaded in parts and stitched together.
 
@@ -24,7 +28,12 @@ The next two settings refer to threaded download. _Maximum simultaneous tiles to
 
 ![Útil paisagem image resolution tab](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-settings-image-resolution.png)
 
-The _Image resolution_ tab determines the final image quality with an approximate meters/pixel resolution based on the final image height. The value to the right determines the maximum distance from the center tile or the aircraft for each resolution setting. Beware that with great resolutions come big files!
+The _Image resolution_ tab determines the final image quality with an approximate meters/pixel resolution based on the final image height. The value to the right determines the maximum distance from the center tile or the aircraft for each resolution setting.
+
+Beware that with great resolutions come big files! The ideal configuration depends on the user
+preferences and the capabilities of the computer. If the image is too big (0.85 m/px or 1.5 m/px, for example), it will occupy a lot of space (up to 260 MB for each scenery tile) and use graphics card, motherboard and storage bandwith more. Too small images (13.57 m/px or worse) give worse visual results, but may be acceptable at distance.
+
+The default setting, shown above, downloads 3.39 m/px images up to 8 Km from the region center (the aircraft, points along the route or a coordinate), 6.78 m/px up to 20 Km and 13.57 m/px up to the maximum download radius. This should be good enough for VFR flying even when deviating from the planned route and very good near the planned flight.
 
 # Tile management tab
 

@@ -49,11 +49,10 @@ and download the installer (`Util_Paisagem_Installer.exe`).
 ## After take-off checklist
 
 1. Launch _Útil paisagem_.
-1. Click "Settings" and configure them approprietly (specially the orthophotos folder and
+1. Click "Settings" and configure them approprietly (specially the images scenery folder and
 connection settings).
 3. Download the scenery of your preference (preferably before launching FlightGear).
-4. Run FlightGear adding the folder **above** the `Orthophotos` folder as an additional scenery
-folder.
+4. Run FlightGear adding the configured folder as an additional scenery folder.
 
 Read more on [usage](Usage) and [settings](Settings).
 

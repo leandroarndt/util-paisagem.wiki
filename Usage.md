@@ -1,8 +1,7 @@
-In order to use _Útil paisagem_, click on "[Settings](Settings)" and adjust the path to scenery imagery to
-an appropriate folder — it has to be called `Orthophotos` (see below). Adjust other settings
-according to your needs. The **parent** of the `Orthophotos` folder must be set at FlightGear
-launcher as an aditional scenery folder (in the case of the example below, it would be the
-`/media/Windows/FlightGear Leandro/Útil paisagem` folder).
+In order to use _Útil paisagem_, click on "[Settings](Settings)" and adjust the path to scenery
+imagery to an appropriate folder. Adjust other settings according to your needs. That folder
+must be set at FlightGear launcher as an aditional scenery folder (in the case of the example
+below, it would be the `/media/Windows/FlightGear Leandro/Útil paisagem` folder).
 
 ![Útil paisagem settings window](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-settings.png)
 
