@@ -44,7 +44,7 @@ The first part of this tab defines:
 - How old a tile must be for automatic image renewal. E.g.: the default 365 days setting determines that an image downloaded more than 365 days ago will be downloaded again.
 - How much time without known use will pass until a tile is automatically downloaded. _Útil paisagem_ will auomatically store information about the last tile usage based on download requirements (either manual download request or aircraft following) and images not used for that amount of time will be automatically deleted.
 
-The second part defines disk usage limits and possible automatical enforcement of this limit (deletion of tiles with the highest unused periods). Manual limit enforcement may also be commanded from the "File" menu. **The default is automatical limit enforcement.**
+The second part defines disk usage limits and possible automatical enforcement of this limit (deletion of tiles with the highest unused periods). Manual limit enforcement may also be commanded from the "File" menu. **The default is automatic limit enforcement.**
 
 # Interface tab
 
