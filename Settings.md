@@ -50,6 +50,10 @@ preferences and the capabilities of the computer. If the image is too big (0.85 
 
 The default setting, shown above, downloads 3.39 m/px images up to 8 Km from the region center (the aircraft, points along the route or a coordinate), 6.78 m/px up to 20 Km and 13.57 m/px up to the maximum download radius. This should be good enough for VFR flying even when deviating from the planned route and very good near the planned flight.
 
+Settings at this tab:
+- Final image resolution: how many meters of terrain will be stored at each image pixel. The lower the number, the higher the definition and the bigger the file size.
+- Maximum range from the center of the download region (right options). If the range exceeds the download radius from the download tab, the download radius will be considered.
+
 # Tile management tab
 
 ![Útil paisagem tile management tab](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-settings-tile-management.png)
