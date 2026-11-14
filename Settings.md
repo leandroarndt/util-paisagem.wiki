@@ -65,8 +65,16 @@ The first part of this tab defines:
 
 The second part defines disk usage limits and possible automatical enforcement of this limit (deletion of tiles with the highest unused periods). Manual limit enforcement may also be commanded from the "File" menu. **The default is automatic limit enforcement.**
 
+Settings at this tab:
+- **Days until downloading new image for tile:** how many days until a tile image is renewed. Defaults to 365.
+- **Days before deleting unused tiles:** how many days until deleting a tile the user has not flown nearby with aircraft following activated or has not requested to download. Defautls to 90.
+
 # Interface tab
 
 ![Útil paisagem interface tab](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-settings-interface.png)
 
-The last settings tab define how much zoom is needed to display one degree tiles or individual scenery tiles. This may improve performance and visualization.
+The last settings tab define how much zoom is needed to display one degree tiles or individual scenery tiles at the application map. This may improve performance and visualization.
+
+Settings at this tab:
+- **Maximum latitude and longitude range for 1 degree tiles display:** the maximum amount of degrees shown at the map visualization in order to display 1 degree wide tiles. If _Útil paisagem_ map shows a wider or taller area, it will display 10 degree tiles.
+- **Maximum latitude and longitude range for scenery tiles display:** same as above, but for individual scenery tiles.
