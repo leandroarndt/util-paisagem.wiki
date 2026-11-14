@@ -10,6 +10,13 @@ The connection information tells _Útil paisagem_ how to reach FlightGear for ai
 
 The bottom part shows the FlightGear launch options regarding Útil paisagem.
 
+Settings at this tab:
+- **Path to FlightGear data folder:** path at which FlightGear data is stored (should be the same set at the simulator config).
+- **Path to scenery imagery:** the folder at which satellite imagery will be downloaded. This should be added to the FlightGear launch options (see configuration at the bottom of this tab).
+- **Host:** the computer at which FlightGear is running (defaults to `localhost`, which is the same computer _Útil paisagem_ runs at).
+- **Port:** telnet port where FlightGear can be reached. Must be the same at the simulator launch options (see the bottom part of this tab).
+- **Interval retrieving aircraft location:** how many seconds to wait before asking FlightGear the aircraft position. Used to follow the aircraft and download the tiles near it.
+
 # Download tab
 
 ![Útil paisagem download settings tab](https://raw.githubusercontent.com/wiki/leandroarndt/util-paisagem/images/util-paisagem-settings-download.png)
@@ -23,6 +30,14 @@ Download size tells how big each image will be when downloaded from the image pr
 The image file format allows setting "DDS" and "PNG" formats or automatic selection based on the file size. Either options works fine with FlightGear.
 
 The next two settings refer to threaded download. _Maximum simultaneous tiles to download_ speeds up download of tiles with smaller resolutions, while _Maximum simultaneous downloads for each tile_ speeds up downloading of tiles with bigger resolutions or at greater latitudes.
+
+Settings at this tab:
+- **Image service:** the provider of satellite imagery.
+- **Download radius:** how far a scenery tile should be downloaded from the center of the region (i.e., distance from the aircraft, coordinate or route).
+- **Download size:** the size of the image retrieved from the image service. If this is smaller than the final tile image, the tile will be divided in multiple parts and stitched to form the final image file. This affects download only, not the final image. 1024 lines is usually a good choice.
+- **Image file format:** format of the image file (DDS or PNG). Defaults to store the smallest file.
+- **Maximum simultaneous tiles to download:** how many scenery tiles will be downloaded at the same time. Helps accelerating download.
+- **Maximum simultaneous downloads for each tile:** if the final image is bigger than the download size, how many downloads will be carried for each tile simultaneously. Note that the maximum number of simultaneous downloads is the result of multiplying this and the previous setting (48 simultaneous downloads in the sample image).
 
 # Image resolution tab
 
