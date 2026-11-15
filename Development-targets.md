@@ -18,6 +18,7 @@
 - Download tiles based on planned route :white_check_mark:
 - Threading :white_check_mark:
 - Disk space management (clean by date or disk usage) :white_check_mark:
+- Avoid downloading ocean tiles according to user preferences (under development for version 0.7)
 
 # Interface :white_check_mark:
 - Working GUI: :white_check_mark:
