@@ -18,8 +18,8 @@
 - Download tiles based on planned route :white_check_mark:
 - Threading :white_check_mark:
 - Disk space management (clean by date or disk usage) :white_check_mark:
-- Load FlightGear flight plans (working for future version 0.7)
-- Avoid downloading ocean tiles according to user preferences (under development for version 0.7)
+- Load FlightGear flight plans :white_check_mark:
+- Avoid downloading ocean tiles according to user preferences :white_check_mark:
 
 # Interface :white_check_mark:
 - Working GUI: :white_check_mark:
