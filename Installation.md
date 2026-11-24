@@ -1,19 +1,13 @@
-There are currently two ways of installing _Útil paisagem_, depending on the computer's
-operating system. Both will create a shortcut to launch it, but the app may still be
+There are currently three ways of installing _Útil paisagem_, depending on the computer's
+operating system. All will create a shortcut to launch it, but the app may still be
 launched from the command line if the user wants.
 
-## Linux (and possibly MacOS)
-
-1. In order to install _Útil paisagem_, first ensure you have [Python 3.13 or higher](https://www.python.org/downloads/) installed.
-2. After this, download the [latest release](https://github.com/leandroarndt/util-paisagem/releases/latest) and decompress it on the folder of your choice.
-3. Run `./install.sh`.
-4. It will then appear on your start menu or desktop. Use those shortcuts to run it.
-
-**Attention:** if the install script cannot find your Python executable, pass it as an argument to the script. E.g.:
-
-```./install.sh -p /path/to/python3.13```
-
 See [Usage](https://github.com/leandroarndt/util-paisagem/wiki/Usage) for post-installation instructions.
+
+## Linux (x86_64)
+
+Download the [latest release](https://github.com/leandroarndt/util-paisagem/releases)'s AppImage, run it and have fun! You may use your favorite AppImage manager to
+place a shortcut at you applications menu.
 
 ## Windows
 
@@ -22,7 +16,20 @@ and download the installer (`Util_Paisagem_Installer.exe`).
 2. Run the installer and follow the instructions.
 3. A shortcut will be created at the start menu. Use this shortcut to run it.
 
-See [Usage](Usage) and [Settings](Settings) for post-installation instructions.
+## Other use cases (possibly MacOS)
+
+1. In order to install _Útil paisagem_, first ensure you have [Python 3.13 or higher](https://www.python.org/downloads/) installed.
+2. After this, download the [latest release](https://github.com/leandroarndt/util-paisagem/releases/latest)'s compressed source code and decompress it on
+the folder of your choice.
+3. Run `./install.sh`.
+4. Download
+[world data](https://github.com/leandroarndt/util-paisagem/raw/refs/heads/main/resources/world_data/GRAY_HR_SR_W.tif)
+and place it at the `resources/world_data` directory.
+5. It will then appear on your start menu or desktop. Use those shortcuts to run it.
+
+**Attention:** if the install script cannot find your Python executable, pass it as an argument to the script. E.g.:
+
+```./install.sh -p /path/to/python3.13```
 
 ## Frequently imagined questions
 
